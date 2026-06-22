@@ -1,0 +1,23 @@
+modules:
+  trigger:
+    - key: issue-created-trigger
+      function: main-function
+      events:
+        - avi:jira:created:issue
+  function:
+    - key: main-function
+      handler: index.run
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:confluence-content.all
+  external:
+    fetch:
+      backend:
+        - https://placeholder.langdock.com
+
+app:
+  id: ari:cloud:ecosystem::app/YOUR-APP-UUID-HERE
+  name: IT Ticket Response

@@ -1,0 +1,9 @@
+{
+  "name": "it-ticket-response",
+  "version": "1.0.0",
+  "description": "Jira Forge app that searches IT Confluence docs and comments on new issues",
+  "type": "module",
+  "dependencies": {
+    "@forge/api": "^4.0.0"
+  }
+}
