@@ -13,6 +13,7 @@ permissions:
     - read:jira-work
     - write:jira-work
     - read:confluence-content.all
+    - search:confluence
   external:
     fetch:
       backend:

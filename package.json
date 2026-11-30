@@ -1,8 +1,16 @@
 {
   "name": "it-ticket-response",
-  "version": "1.0.0",
-  "description": "Jira Forge app that searches IT Confluence docs and comments on new issues",
+  "version": "1.1.0",
+  "description": "Jira Forge app that answers new IT tickets with an LLM grounded in your Confluence docs (RAG)",
   "type": "module",
+  "license": "MIT",
+  "author": "Suhail Ahamed (https://github.com/suhail1011)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
   "dependencies": {
     "@forge/api": "^4.0.0"
   }
